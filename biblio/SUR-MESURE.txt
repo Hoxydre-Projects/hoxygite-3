@@ -1,0 +1,3 @@
+Composants des pièces sur mesure :
+Magic UI (https://magicui.design) : MIT
+React Bits (https://reactbits.dev) : MIT + Commons Clause
